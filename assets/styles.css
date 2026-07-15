@@ -153,6 +153,7 @@ button{font-family:inherit;cursor:pointer}
 .menu-item{padding:14px 0;border-bottom:1px solid var(--line-soft)}
 .menu-item .mi-top{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
 .menu-item .mi-name{font-weight:600;font-size:1.05rem}
+.menu-item .mi-price{font-family:var(--display);font-weight:400;font-size:1.05rem;color:var(--rust-deep);white-space:nowrap;letter-spacing:.01em}
 .menu-item .mi-desc{display:block;color:var(--ink-2);font-weight:300;font-size:.92rem;margin-top:3px}
 .menu-note{margin-top:10px;text-align:center;font-size:.9rem;color:var(--ink-2);background:var(--cream);border:1px dashed var(--rust);border-radius:8px;padding:16px 20px}
 

@@ -41,9 +41,9 @@
       'home.v3.n': 'Barra abierta', 'home.v3.p': 'Con reserva o walk-in, de martes a sábado.',
 
       'home.dishes.kick': 'De la cocina', 'home.dishes.title': 'Algunos platos de la casa',
-      'home.dishes.d1': 'Tartar de pato', 'home.dishes.d2': 'Pollo frito jerk',
-      'home.dishes.d3': 'Club sándwich', 'home.dishes.d4': 'Brasa y fuego',
-      'home.dishes.d5': 'Guisantes y caviar', 'home.dishes.d6': 'Postre de la casa',
+      'home.dishes.d1': 'De la barra', 'home.dishes.d2': 'Cocina de brasa',
+      'home.dishes.d3': 'Producto de mercado', 'home.dishes.d4': 'Brasa y fuego',
+      'home.dishes.d5': 'De temporada', 'home.dishes.d6': 'Dulce de la casa',
 
       'home.rev.kick': 'Valoración', 'home.rev.title': 'Lo que dicen en Google',
       'home.rev.count': 'en Google Maps',
@@ -52,7 +52,7 @@
       'home.loc.text': 'Calle de Santander, 8. Reserva por teléfono, WhatsApp o TheFork.',
 
       'page.carta.title': 'Nuestra carta', 'page.carta.sub': 'Cocina de mercado. Elige una categoría.',
-      'carta.note': 'La carta es de mercado y cambia cada mes según el producto de temporada. Estos son platos representativos de nuestra cocina; precios y disponibilidad se confirman en el local.',
+      'carta.note': 'Precios con IVA incluido. La carta es de mercado y puede cambiar según temporada y disponibilidad; los vinos se confirman en la barra del día.',
       'carta.tab.all': 'Todo',
 
       'page.galeria.title': 'Galería', 'page.galeria.sub': 'El local, la barra y nuestros platos.',
@@ -94,9 +94,9 @@
       'home.v3.n': 'Open bar', 'home.v3.p': 'With a booking or walk-in, Tuesday to Saturday.',
 
       'home.dishes.kick': 'From the kitchen', 'home.dishes.title': 'A few house dishes',
-      'home.dishes.d1': 'Duck tartare', 'home.dishes.d2': 'Jerk fried chicken',
-      'home.dishes.d3': 'Club sandwich', 'home.dishes.d4': 'Fire and embers',
-      'home.dishes.d5': 'Peas and caviar', 'home.dishes.d6': 'House dessert',
+      'home.dishes.d1': 'From the bar', 'home.dishes.d2': 'Wood-fire cooking',
+      'home.dishes.d3': 'Market produce', 'home.dishes.d4': 'Fire and embers',
+      'home.dishes.d5': 'Seasonal picks', 'home.dishes.d6': 'House dessert',
 
       'home.rev.kick': 'Rating', 'home.rev.title': 'What people say on Google',
       'home.rev.count': 'on Google Maps',
@@ -105,7 +105,7 @@
       'home.loc.text': 'Calle de Santander, 8. Book by phone, WhatsApp or TheFork.',
 
       'page.carta.title': 'Our menu', 'page.carta.sub': 'Market-driven cooking. Pick a category.',
-      'carta.note': 'The menu follows the market and changes every month with seasonal produce. These are representative dishes of our kitchen; prices and availability are confirmed on site.',
+      'carta.note': 'Prices include VAT. The menu follows the market and may change with the season and availability; wines are confirmed at the daily bar list.',
       'carta.tab.all': 'All',
 
       'page.galeria.title': 'Gallery', 'page.galeria.sub': 'The venue, the bar and our dishes.',
@@ -134,28 +134,27 @@
     }
   };
 
-  /* -------- CARTA (datos bilingües, sin precios inventados) -------- */
+  /* -------- CARTA (carta real del local, foto del PDF facilitada por el cliente, IVA incluido) -------- */
   var MENU = [
-    { cat: 'entrantes', es: 'Para picar', en: 'Starters', items: [
-      { es: ['Piparras fritas en tempura', 'Con cacahuete y guindilla seca.'], en: ['Tempura-fried piparra peppers', 'With peanut and dried chilli.'] },
-      { es: ['Ostra frita', 'Con salsa de mango y habanero.'], en: ['Fried oyster', 'With mango and habanero sauce.'] },
-      { es: ['Flores de calabacín rebozadas', 'Rellenas de ricotta y burrata, con anchoa.'], en: ['Battered courgette flowers', 'Stuffed with ricotta and burrata, with anchovy.'] },
-      { es: ['Callos de bacalao', 'Con beurre blanc.'], en: ['Cod tripe', 'With beurre blanc.'] },
-      { es: ['Mollejas a la brasa', 'Estilo carbonara, con guanciale.'], en: ['Grilled sweetbreads', 'Carbonara style, with guanciale.'] },
-      { es: ['Tatin de cebolla', 'Con crème fraîche.'], en: ['Onion tatin', 'With crème fraîche.'] }
+    { cat: 'entrantes', es: 'Entrantes', en: 'Starters', items: [
+      { es: ['Pan', ''], en: ['Bread', ''], price: '2,5€' },
+      { es: ['Pan y mantequilla de la semana', ''], en: ["Bread and this week's butter", ''], price: '6€' },
+      { es: ['Aceitunas ahumadas aliñadas', ''], en: ['Smoked, dressed olives', ''], price: '3€' },
+      { es: ['Ostra frita', 'Mango, tamarindo y Carolina Reaper.'], en: ['Fried oyster', 'Mango, tamarind and Carolina Reaper.'], price: '5€' },
+      { es: ['Flor de calabacín frita', 'Espinaca-ricotta y garum.'], en: ['Fried courgette flower', 'Spinach-ricotta and garum.'], price: '4,5€' },
+      { es: ['Lengua en escabeche', 'Hinojo y napicol.'], en: ['Pickled tongue', 'Fennel and napicol.'], price: '8€' }
     ]},
     { cat: 'platos', es: 'Platos', en: 'Mains', items: [
-      { es: ['Tartar de pato', 'Con gochujang, kumquat y menta.'], en: ['Duck tartare', 'With gochujang, kumquat and mint.'] },
-      { es: ['Brocheta de sepia', 'Con pita, garbanzos y crème fraîche.'], en: ['Cuttlefish skewer', 'With pita, chickpeas and crème fraîche.'] },
-      { es: ['Callos de ternera', 'Con tomate, pecorino y menta.'], en: ['Veal tripe', 'With tomato, pecorino and mint.'] },
-      { es: ['Gnocchi fritos', 'Con mole y tatemada.'], en: ['Fried gnocchi', 'With mole and tatemada sauce.'] },
-      { es: ['Longaniza a la brasa', 'Con puré de cebolla.'], en: ['Grilled longaniza sausage', 'With onion purée.'] },
-      { es: ['Pollo frito jerk', 'Marinado, con piña y coleslaw.'], en: ['Jerk fried chicken', 'Marinated, with pineapple and coleslaw.'] },
-      { es: ['Club sándwich Barbaric', 'Pastrami, tuna melt o club: cambia según la semana.'], en: ['Barbaric club sandwich', 'Pastrami, tuna melt or club — changes weekly.'] }
+      { es: ['Flatbread', 'XO de conejo y alficoz encurtido.'], en: ['Flatbread', 'Rabbit XO sauce and pickled alficoz cucumber.'], price: '16€' },
+      { es: ['Tatin de endibia', 'Con crème fraîche.'], en: ['Endive tatin', 'With crème fraîche.'], price: '16€' },
+      { es: ['Köfta de cordero', 'Labneh y pimiento encurtido.'], en: ['Lamb köfta', 'Labneh and pickled pepper.'], price: '18€' },
+      { es: ['Ventresca de atún', 'Berenjena frita y charcutiere.'], en: ['Tuna belly', 'Fried aubergine and charcutière sauce.'], price: '27€' },
+      { es: ['Clóchinas', 'Vin jaune, cacahuetes y mayo.'], en: ['Clóchinas mussels', 'Vin jaune, peanuts and mayo.'], price: '17€' },
+      { es: ['Piombi carbonata', ''], en: ['Piombi carbonata', ''], price: '16€' }
     ]},
-    { cat: 'postres', es: 'Postres', en: 'Desserts', items: [
-      { es: ['Flan de miso y algarroba', 'Receta de la casa.'], en: ['Miso and carob flan', 'House recipe.'] },
-      { es: ['Brandy snap', 'Con chufa, miso y caramelo salado.'], en: ['Brandy snap', 'With tiger nut, miso and salted caramel.'] }
+    { cat: 'dulces', es: 'Dulces', en: 'Desserts', items: [
+      { es: ['Helado de leche ahumada', 'Fresas y saúco.'], en: ['Smoked milk ice cream', 'Strawberries and elderflower.'], price: '7,5€' },
+      { es: ['Gofre de zanahoria', 'Chocolate chipotle, nata de jengibre y caramelo shiokoji.'], en: ['Carrot waffle', 'Chipotle chocolate, ginger cream and shiokoji caramel.'], price: '8€' }
     ]},
     { cat: 'vinos', es: 'Vinos naturales', en: 'Natural wines', items: [
       { es: ['Vinos naturales de pequeños productores', 'España, Francia y algo más.'], en: ['Natural wines from small producers', 'Spain, France and beyond.'] },
@@ -287,7 +286,8 @@
       out += '<div class="menu-cat" data-cat="' + c.cat + '"><h2>' + c[LANG] + '</h2><div class="menu-list">';
       c.items.forEach(function (it) {
         var d = it[LANG];
-        out += '<div class="menu-item"><div class="mi-top"><span class="mi-name">' + d[0] + '</span></div>' +
+        out += '<div class="menu-item"><div class="mi-top"><span class="mi-name">' + d[0] + '</span>' +
+          (it.price ? '<span class="mi-price">' + it.price + '</span>' : '') + '</div>' +
           (d[1] ? '<span class="mi-desc">' + d[1] + '</span>' : '') + '</div>';
       });
       out += '</div></div>';
