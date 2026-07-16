@@ -29,7 +29,7 @@
     es: {
       'nav.inicio': 'Inicio', 'nav.carta': 'Carta', 'nav.galeria': 'Galería',
       'nav.resenas': 'Reseñas', 'nav.contacto': 'Contacto',
-      'cta.carta': 'Ver la carta', 'cta.reservar': 'Reservar mesa', 'cta.wa': 'WhatsApp',
+      'cta.carta': 'Ver la carta', 'cta.reservar': 'Reservar', 'cta.wa': 'WhatsApp',
       'cta.llamar': 'Llamar', 'cta.comollegar': 'Cómo llegar', 'cta.verResenas': 'Ver reseñas',
       'cta.verGaleria': 'Ver la galería', 'cta.verCarta': 'Ver la carta completa',
 
@@ -68,6 +68,7 @@
       'contacto.verMapa': 'Ver el mapa',
       'reserva.title': 'Reserva tu mesa', 'reserva.sub': 'Gestionamos las reservas a través de TheFork. También puedes escribirnos por WhatsApp o venir sin reserva.',
       'reserva.cta': 'Reservar en TheFork', 'reserva.ctaTab': 'Abrir en una pestaña nueva',
+      'reserva.fallback': 'Si el formulario no aparece en unos segundos, tu navegador puede estar bloqueando el widget. Reserva directamente con el botón de arriba.',
 
       'status.open': 'Abierto ahora', 'status.closeAt': 'Abierto · cierra a las {h}',
       'status.closed': 'Cerrado', 'status.opensToday': 'Cerrado · abre hoy a las {h}',
@@ -82,7 +83,7 @@
     en: {
       'nav.inicio': 'Home', 'nav.carta': 'Menu', 'nav.galeria': 'Gallery',
       'nav.resenas': 'Reviews', 'nav.contacto': 'Contact',
-      'cta.carta': 'View the menu', 'cta.reservar': 'Book a table', 'cta.wa': 'WhatsApp',
+      'cta.carta': 'View the menu', 'cta.reservar': 'Reserve', 'cta.wa': 'WhatsApp',
       'cta.llamar': 'Call', 'cta.comollegar': 'Get directions', 'cta.verResenas': 'Read reviews',
       'cta.verGaleria': 'View the gallery', 'cta.verCarta': 'See the full menu',
 
@@ -121,6 +122,7 @@
       'contacto.verMapa': 'Show the map',
       'reserva.title': 'Book your table', 'reserva.sub': 'We manage bookings through TheFork. You can also write to us on WhatsApp or just walk in.',
       'reserva.cta': 'Book on TheFork', 'reserva.ctaTab': 'Open in a new tab',
+      'reserva.fallback': "If the form doesn't appear in a few seconds, your browser may be blocking the widget. Book directly with the button above.",
 
       'status.open': 'Open now', 'status.closeAt': 'Open · closes at {h}',
       'status.closed': 'Closed', 'status.opensToday': 'Closed · opens today at {h}',
