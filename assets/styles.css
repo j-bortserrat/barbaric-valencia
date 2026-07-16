@@ -208,12 +208,14 @@ button{font-family:inherit;cursor:pointer}
 .res-card h2{font-family:var(--display);font-weight:400;font-size:clamp(1.7rem,3.6vw,2.3rem);margin-bottom:10px;letter-spacing:.01em}
 .res-card p{color:rgba(255,255,255,.78);font-weight:300;margin-bottom:26px;max-width:520px;margin-left:auto;margin-right:auto}
 .res-card .btn-primary{padding:16px 36px}
-.tf-iframe-wrap{margin-top:36px;background:#fff;border-radius:10px;overflow:hidden;min-height:560px;position:relative;text-align:left}
-.tf-iframe-wrap iframe{width:100%;min-height:560px;border:0;display:block;position:relative;z-index:1;background:#fff}
+/* Alturas recomendadas por TheFork para el widget de calendario según ancho de pantalla */
+.tf-iframe-wrap{margin-top:36px;background:#fff;border-radius:10px;overflow:hidden;height:550px;position:relative;text-align:left}
+.tf-iframe-wrap iframe{width:100%;height:100%;border:0;display:block;position:relative;z-index:1;background:#fff}
 .tf-iframe-fallback{position:absolute;inset:0;z-index:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;background:#fff;color:var(--ink)}
 .tf-iframe-fallback svg{width:40px;height:40px;color:var(--rust-deep);margin-bottom:16px}
 .tf-iframe-fallback p{color:var(--ink-2);max-width:400px;font-weight:300;font-size:.92rem}
-@media(max-width:640px){.tf-iframe-wrap,.tf-iframe-wrap iframe{min-height:480px}}
+@media(max-width:516px){.tf-iframe-wrap{height:650px}}
+@media(max-width:320px){.tf-iframe-wrap{height:840px}}
 
 /* ---------- FLOATING ---------- */
 .f-status{position:fixed;left:18px;bottom:18px;z-index:150;display:inline-flex;align-items:center;gap:9px;
