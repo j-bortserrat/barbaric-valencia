@@ -68,7 +68,7 @@
       'contacto.verMapa': 'Ver el mapa',
       'reserva.title': 'Reserva tu mesa', 'reserva.sub': 'Gestionamos las reservas a través de TheFork. También puedes escribirnos por WhatsApp o venir sin reserva.',
       'reserva.cta': 'Reservar en TheFork', 'reserva.ctaTab': 'Abrir en una pestaña nueva',
-      'reserva.fallback': 'Si el formulario no aparece en unos segundos, tu navegador puede estar bloqueando el widget. Reserva directamente con el botón de arriba.',
+      'reserva.fallback': 'Si el formulario no aparece, hay que autorizar este dominio en TheFork Manager (Configuración → Módulo de reservas → Homepage). Mientras tanto, reserva con el botón de arriba.',
 
       'status.open': 'Abierto ahora', 'status.closeAt': 'Abierto · cierra a las {h}',
       'status.closed': 'Cerrado', 'status.opensToday': 'Cerrado · abre hoy a las {h}',
@@ -122,7 +122,7 @@
       'contacto.verMapa': 'Show the map',
       'reserva.title': 'Book your table', 'reserva.sub': 'We manage bookings through TheFork. You can also write to us on WhatsApp or just walk in.',
       'reserva.cta': 'Book on TheFork', 'reserva.ctaTab': 'Open in a new tab',
-      'reserva.fallback': "If the form doesn't appear in a few seconds, your browser may be blocking the widget. Book directly with the button above.",
+      'reserva.fallback': "If the form doesn't appear, this domain needs to be authorised in TheFork Manager (Settings → Booking module → Homepage). Meanwhile, book with the button above.",
 
       'status.open': 'Open now', 'status.closeAt': 'Open · closes at {h}',
       'status.closed': 'Closed', 'status.opensToday': 'Closed · opens today at {h}',
